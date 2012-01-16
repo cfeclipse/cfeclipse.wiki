@@ -1,6 +1,5 @@
-
 ***
-**PLEASE NOTE THIS WIKI IS UNDER CONSTRUCTION**: To visit the old wiki - go here: http://trac.cfeclipse.org/
+**PLEASE NOTE THIS WIKI IS UNDER CONSTRUCTION**: We are currently transitioning to github. To visit the old wiki - go here: http://trac.cfeclipse.org/
 ***
 
 # CFEclipse - The Eclipse CFML IDE Plugin
