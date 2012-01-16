@@ -1,3 +1,7 @@
+***
+> **PLEASE NOTE THIS WIKI IS UNDER CONSTRUCTION**: To visit the old wiki - go here: http://trac.cfeclipse.org/
+***
+
 # CFEclipse - The Eclipse CFML IDE Plugin
 The goal of the CFEclipse project is to create a plugin for the Eclipse platform that provides a professional quality IDE for CFML developers. CFEclipse offers all of the features found in traditional CFML editors and several that are unique to CFEclipse.
 
