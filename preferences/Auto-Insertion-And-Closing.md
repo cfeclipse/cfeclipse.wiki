@@ -1,4 +1,3 @@
-
 In the CFEclipse>Editor>Auto-insertion and closing preference page, 
 you can manage how CFEclipse auto-inserts closing quotes, hashes, brackets,
 and so on.
