@@ -26,8 +26,8 @@ The next release should have better parsing and other kewlness
 ## The CFEclipse Project
 * [CFEclipse home page](http://cfeclipse.org)
 * [[Mailing Lists]] / Contact Us
-* [How To Report Bugs][Reporting Bugs]
-* [How Can I Help With CFEclipse Development?][How You Can Contribute To CFEclipse]
+* [How To Report Bugs][Reporting-Bugs]
+* [How Can I Help With CFEclipse Development?][How-You-Can-Contribute-To-CFEclipse]
 * [CFEclipse Development Roadmap][roadmap]
 
 ## CFEclipse News
@@ -39,9 +39,9 @@ The next release should have better parsing and other kewlness
 * [[Troubleshooting]]
 
 ## Installation
-* [CFEclipse Installation][Installing CFEclipse] (includes [suggested plugins][Installing CFEclipse Extra Plugins])
+* [CFEclipse Installation][Installing-CFEclipse] (includes [suggested plugins][Installing-CFEclipse-Extra-Plugins])
 * [[Command Line Switches]]
-* [Performance Settings - eclipse.ini][Performance Settings]
+* [Performance Settings - eclipse.ini][Performance-Settings]
 * [Setting up CFEclipseCall][CFEclipseCall] (double click access to cfm/cfc files)
 
 ## Configuration / Features
@@ -55,11 +55,11 @@ The next release should have better parsing and other kewlness
 * List of editors that support CFML
 
 ## CFEclipse Developer Topics
-* [How to checkout CFEclipse source][checking out cfeclipse]
-* [How to build CFEclipse from source][building cfeclipse]
+* [How to checkout CFEclipse source][checking-out-cfeclipse]
+* [How to build CFEclipse from source][building-cfeclipse]
 * [[Release Cycle]]
-* Build Errors? [How To View Error Logs][Viewing Eclipse Error Logs]
+* Build Errors? [How To View Error Logs][Viewing-Eclipse-Error-Logs]
 * [[How It Works]]
 * [[Common Bits of Code]]
-* [Eclipse Programming Links][Eclipse Plugin Development Links]
+* [Eclipse Programming Links][Eclipse-Plugin-Development-Links]
 * [[Mylyn Trac Task Integration]]

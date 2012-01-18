@@ -19,7 +19,7 @@ update sites, features, etc.)
 
 In order to contribute code back (commit) to Subversion, you will need to
 first establish a **Trac** account. Please join the CFEclipse Developers
-[mailing list][mailing lists] and request access.
+[mailing list][mailing-lists] and request access.
 
 ### Eclipse Subversion Clients
 

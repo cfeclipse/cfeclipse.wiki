@@ -88,7 +88,7 @@ two.
   * Wizards for common tasks such as creating a CFC. 
   * Code Insight 
   * [[Code Folding]] 
-  * [Snippets for common coding tasks][code snippets] 
+  * [Snippets for common coding tasks][code-snippets] 
   * Task List 
   * Tag Completion 
   * Syntax Highlighting 
@@ -122,13 +122,13 @@ Adobe has consulted Mark Drew during the development of ColdFusion Builder.
 ### Install CFEclipse
 
 > You 'install' CFEclipse [from within the Eclipse
-IDE][Installing CFEclipse]. You might consider using the 'WTP all in one'
+IDE][Installing-CFEclipse]. You might consider using the 'WTP all in one'
 Eclipse version from [http://download.eclipse.org/webtools/downloads/drops/R2.0/R%C2%AD2.0%C2%AD200706260303/](http://download.eclipse.org/webtools/downloads/drops/R2.0/R%C2%AD2.0%C2%AD200706260303/) as it has a few extra bits like CSS and HTML editing
 and CFEclipse will drop right into it.
 
 ### Contribute or Help Out With CFEclipse Development?
 
-> Check out [this page][How You Can Contribute To CFEclipse] to learn how you can give back
+> Check out [this page][How-You-Can-Contribute-To-CFEclipse] to learn how you can give back
 to the CFEclipse project. We can always use help!
 
 ### Preview a page?
@@ -193,7 +193,7 @@ Also see [[Other Useful Plugins]]
 
 ### Use CF Unit or the CF Framework Explorer?
 
-> See the section on [installing extra plugins][Installing CFEclipse Extra Plugins]
+> See the section on [installing extra plugins][Installing-CFEclipse-Extra-Plugins]
 
 ### View a file in split screen (like in CFStudio)?
 
@@ -206,7 +206,7 @@ isn't a true 'split view' but is as close as you can get in Eclipse):
 ### Enable !ColdFusion 8 syntax dictionaries?
 
 > You simply need to download the new dictionary files - [more info
-here][ColdFusion8 Syntax Dictionaries]
+here][ColdFusion8-Syntax-Dictionaries]
 
 ### Enable line numbers?
 
@@ -214,7 +214,7 @@ here][ColdFusion8 Syntax Dictionaries]
 
 ### Setup my default browser?
 
-> You can set up [two different browsers][Setting a default browser] for
+> You can set up [two different browsers][Setting-a-default-browser] for
 quickly viewing code
 
 ### Modify or add keyboard shortcuts?
