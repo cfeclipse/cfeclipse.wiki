@@ -82,7 +82,7 @@ use CFEclipse 1.3.1.6.
 ### I installed the Adobe ColdFusion plugin but can't find the RDS
 configuration!
 
-See [this page][Installing-RDS-Support] on how to install the Adobe ColdFusion plugin.
+See [this page](Installing-RDS-Support) on how to install the Adobe ColdFusion plugin.
 
 ### Issues with Adobe ColdFusion Extensions for Eclipse and Ganymede
 

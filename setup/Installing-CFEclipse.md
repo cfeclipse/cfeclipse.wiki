@@ -56,12 +56,12 @@ Eclipse 3.4 and earlier:
 
 ## Additional ColdFusion Related Plugins
 
-  * [ColdFusion 8 Extensions for Eclipse (RDS, Debugger, wizards and more)][Installing-RDS-Support]
+  * [ColdFusion 8 Extensions for Eclipse (RDS, Debugger, wizards and more)](Installing-RDS-Support)
   * [ColdFusion 8 Help Files for Eclipse](http://download.macromedia.com/pub/coldfusion/8/eclipsehelp/CF8-Help.jar)
 
 ## Other Plugins
 
-  * [Other Useful Plugins (CSS, File management, Version Control, etc.)][Other-Useful-Plugins]
+  * [Other Useful Plugins (CSS, File management, Version Control, etc.)](Other-Useful-Plugins)
 
 ## Manual Installation
 
