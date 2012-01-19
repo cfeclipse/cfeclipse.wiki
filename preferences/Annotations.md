@@ -3,7 +3,7 @@
 An annotation is a piece of information attached to your CFML page which 
 displays information such as errors, breakpoints, and bookmarks etc.
 
-You can control how different annotation types are displayed in Preferences, under CFEclipse>Editor>Annotations.
+You can control how different annotation types are displayed in Preferences, under `CFEclipse`>`Editor`>`Annotations`.
 
 For each annotation type, you can pick a colour to use, and decide whether it is shown in:
  * Overview ruler - the ruler to the right hand side of the scrollbar 
