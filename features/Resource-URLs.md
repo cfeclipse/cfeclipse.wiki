@@ -9,7 +9,7 @@ For example, if you have the following directory structure:
       * index.cfm 
 
 And you right click on the "views" folder -> CFEclipse -> Edit URL and set the
-url to be [http://localhost/](http://localhost/) then when you are editing
+url to be `http://localhost/` then when you are editing
 index.cfm and click on "Browse" -> "Browse to Current Page" it would then open
 up the following url: `http://localhost/index.cfm`
 
