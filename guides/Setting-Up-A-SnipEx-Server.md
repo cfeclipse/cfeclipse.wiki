@@ -1,4 +1,3 @@
-
 To setup a SnipEx server, the first step is to download the SnipEx server software.
 
 This is currently available from RIAForge at [snipex.riaforge.org](http://snipex.riaforge.org)
@@ -16,10 +15,9 @@ This package contains the server components for SnipEx. Its
 made up of two CFC's: Application.cfc and SnipEx.cfc.
 
 You can define the settings you require in Application.cfc and change the
-behaviour of your SnipEx server in the
-SnipEx.cfc
+behaviour of your SnipEx server in the SnipEx.cfc
 
-Once you have installed the datbase using the snipex.sql file (this is for
+Once you have installed the database using the snipex.sql file (this is for
 mySQL but you can easily modify it to support any database) you need to create
 an entry in the lib table for your initial library.
 
