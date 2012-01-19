@@ -1,9 +1,10 @@
+# CFEclipse - The Eclipse CFML IDE Plugin
+
 ***
 **PLEASE NOTE THIS WIKI IS UNDER CONSTRUCTION**: We are currently transitioning to github, and the information below is incomplete. 
 To visit the old wiki - go here: http://trac.cfeclipse.org/
 ***
 
-# CFEclipse - The Eclipse CFML IDE Plugin
 The goal of the CFEclipse project is to create a plugin for the Eclipse platform that provides a professional quality IDE for CFML developers. CFEclipse offers all of the features found in traditional CFML editors and several that are unique to CFEclipse.
 
 As well as allowing developers to take advantage of the wealth of other Eclipse plugins, CFEclipse comes with a developer friendly price tag... It's FREE! CFEclipse is an open-source project solely supported by volunteers! 
@@ -28,39 +29,39 @@ The next release should have better parsing and other kewlness
 * [CFEclipse home page](http://cfeclipse.org)
 * [[Mailing Lists]] / Contact Us
 * [How To Report Bugs](Reporting-Bugs)
-* [How Can I Help With CFEclipse Development?](How-You-Can-Contribute-To-CFEclipse)
-* [CFEclipse Development Roadmap](roadmap)
+* [How Can I Help With CFEclipse Development?](wiki/How-You-Can-Contribute-To-CFEclipse)
+* [CFEclipse Development Roadmap](wiki/roadmap)
 
 ## CFEclipse News
-* Templates in CFEclipse
+* [Templates in CFEclipse](http://blog.mxunit.org/2009/10/new-in-cfeclipse-templates.html)
 
 ## Support / Help
-* [Frequently Asked Questions](FAQ)
+* [Frequently Asked Questions](wiki/FAQ)
 * [[Known Issues]]
 * [[Troubleshooting]]
 
 ## Installation
-* [CFEclipse Installation](Installing-CFEclipse) (includes [suggested plugins](Installing-CFEclipse-Extra-Plugins))
+* [[Installing CFEclipse]] (includes [suggested plugins](Installing-CFEclipse-Extra-Plugins))
 * [[Command Line Switches]]
-* [Performance Settings - eclipse.ini](Performance-Settings)
-* [Setting up CFEclipseCall](CFEclipseCall) (double click access to cfm/cfc files)
+* [[Performance Settings]]
+* [Setting up CFEclipseCall](wiki/CFEclipseCall) (double click access to cfm/cfc files)
 
 ## Configuration / Features
-* [Preferences and Configuration](preferences)
-* [Features](features)
+* [[Preferences]]
+* [[Features]]
 
 ## Articles and Resources
-* CFEclipse TV
-* CFEclipse on del.icio.us
-* External Articles and Resources
-* List of editors that support CFML
+* [CFEclipse TV](http://www.cfeclipse.org/cfeclipsetv.cfm)
+* [CFEclipse on del.icio.us](http://delicious.com/search?p=cfeclipse)
+* [[External Articles and Resources]]
+* [List of editors that support CFML](wiki/cfml-editor-list)
 
 ## CFEclipse Developer Topics
-* [How to checkout CFEclipse source](checking-out-cfeclipse)
-* [How to build CFEclipse from source](building-cfeclipse)
+* [How to checkout CFEclipse source](wiki/checking-out-cfeclipse)
+* [How to build CFEclipse from source](wiki/building-cfeclipse)
 * [[Release Cycle]]
-* Build Errors? [How To View Error Logs](Viewing-Eclipse-Error-Logs)
+* Build Errors? [How To View Error Logs](wiki/Viewing-Eclipse-Error-Logs)
 * [[How It Works]]
 * [[Common Bits of Code]]
-* [Eclipse Programming Links](Eclipse-Plugin-Development-Links)
+* [Eclipse Programming Links](wiki/Eclipse-Plugin-Development-Links)
 * [[Mylyn Trac Task Integration]]
