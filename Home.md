@@ -1,4 +1,4 @@
-# CFEclipse - The Eclipse CFML IDE Plugin
+# CFEclipse - The Eclipse CFML Plugin
 
 ***
 **PLEASE NOTE THIS WIKI IS UNDER CONSTRUCTION**: We are currently transitioning to github, and the information below is incomplete. 
