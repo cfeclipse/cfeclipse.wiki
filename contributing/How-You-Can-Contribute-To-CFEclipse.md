@@ -1,5 +1,4 @@
-
-  1. Submit bugs if you find them - make sure to read [[How To Report Bugs]] first!! 
+  1. Submit bugs if you find them - make sure to read [How To Report Bugs](reporting-bugs) first!! 
   2. Help others on the CFEclipse [[mailing lists]]
   3. Consider making a [donation](http://cfeclipse.org/about.cfm)
 
