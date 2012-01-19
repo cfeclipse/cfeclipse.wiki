@@ -1,6 +1,4 @@
-
   * [[Code Snippets]]
-  * [[CFUnit]]
   * [[Scribble Pad]]
   * [[Restore Deleted Files]]
   * [[Speed Up Eclipse]]
