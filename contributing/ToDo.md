@@ -1,5 +1,3 @@
-
-
 This is a task/todo list for the CFEclipse Project Team.
 
 ## Dev Team
@@ -22,7 +20,5 @@ This is a task/todo list for the CFEclipse Project Team.
     * Develop tutorials / video for each feature 
   * Collect and document a list of 'best of' plugins that are useful to extend CFEclipse (SVN, SQL, HTML/JS, etc) 
     * Explore how best to deliver 'bundles' with common plugins 
-    * Yoxos? 
-
-
-
+    * Yoxos?
+  * Check and promote [Current Items We Need Help With](How-You-Can-Contribute-To-CFEclipse)
