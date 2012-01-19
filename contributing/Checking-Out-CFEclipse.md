@@ -1,5 +1,8 @@
+
+***
 **NOTE:** This page is out of date - CFEclipse is now available via GitHub.
 <!-- TODO: Update page. -->
+***
 
 Anyone can **checkout** the CFEclipse source from Subversion:
 
@@ -63,4 +66,4 @@ file that can be sent to the CFEclipse team for evaluation.
 
 ## Building CFEclipse
 
-Please see []Building CFEclipse]]
+Please see [[Building CFEclipse]]
