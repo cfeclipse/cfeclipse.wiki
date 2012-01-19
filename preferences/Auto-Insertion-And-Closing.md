@@ -1,4 +1,6 @@
-In the CFEclipse>Editor>Auto-insertion and closing preference page, 
+# Preferences : Auto-Insertion And Closing
+
+In the `CFEclipse`>`Editor`>`Auto-insertion and closing` preference page, 
 you can manage how CFEclipse auto-inserts closing quotes, hashes, brackets,
 and so on.
 
@@ -8,3 +10,5 @@ characters are entered.
 
 <!-- TODO: Update old screenshot -->
 ![auto-insertions and closing preference screenshot](images/preference_auto-insertion.png)
+
+[Back to Preferences](preferences)
