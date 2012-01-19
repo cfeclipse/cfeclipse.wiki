@@ -1,4 +1,4 @@
-The Snip Tree View allows users to organise code snippets that can be used in
+The Snip Tree View allows users to organise [[code snippets]] that can be used in
 the CFEclipse Editor.
 
 **System Snippet Variables**
@@ -47,3 +47,4 @@ the CFEclipse Editor.
     </body>
     </html>
     
+See Also: [[Code Snippets]]
