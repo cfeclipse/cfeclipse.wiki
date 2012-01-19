@@ -321,6 +321,11 @@ This would prompt you to enter a date:
     Add your snippet here!!
     
 
+### See Also
+[[Snip Tree View]]
+[[SnipEx]]
+
+
 ### References
 
   * [MXUnit : Timesavers - CFEclipse Snippets](http://blog.mxunit.org/2009/04/timesavers-cfeclipse-snippets.html) Getting started with snippets (includes download of snippets) 
@@ -329,7 +334,4 @@ This would prompt you to enter a date:
   * [Dan Wilson : Seven snippets for highly effective developers](http://www.nodans.com/index.cfm/2007/7/9/Seven-snippets-for-highly-effective-developers)
   * [DopeFly : My CFEclipse Snippets](http://www.dopefly.com/techblog/entry.cfm?entry=119) () 
   * [Aaron West : My CFEclipse Snippets](http://www.trajiklyhip.com/blog/index.cfm/2006/4/18/My-CFEclipse-Snippets) (includes download of snippets) 
-  * [Andy Jarrett : Fusedoc Snippets for CFEclipse (and Homesite as well)](http://www.andyjarrett.co.uk/andy/blog/index.cfm/2005/3/10/Fusefoc-snippets-for-CFE-and-HS-aswell) (includes a download of snippets) 
-
-
-
+  * [Andy Jarrett : Fusedoc Snippets for CFEclipse (and Homesite as well)](http://www.andyjarrett.co.uk/andy/blog/index.cfm/2005/3/10/Fusefoc-snippets-for-CFE-and-HS-aswell) (includes a download of snippets)
