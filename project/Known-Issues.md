@@ -1,16 +1,14 @@
-
  1. File Explorer View Broken
  2. Plug-in "org.cfeclipse.cfml" version "1.3.1.6" referenced by this feature ...
  3. Missing tag-insight
  4. Missing line numbers
+ 5. Adobe ColdFusion Extensions for Eclipse
+   a. Missing "Insert Breakpoint" with CF8 Step Debugger
+   b. I installed the Adobe ColdFusion plugin but can't find the RDS ...
+   c. Issues with Adobe ColdFusion Extensions for Eclipse and Ganymede
 
-Adobe ColdFusion Extensions for Eclipse
- 1. Missing "Insert Breakpoint" with CF8 Step Debugger
- 2. I installed the Adobe ColdFusion plugin but can't find the RDS ...
- 3. Issues with Adobe ColdFusion Extensions for Eclipse and Ganymede
 
-
-### File Explorer View Broken
+## File Explorer View Broken
 
 In recent releases of CFEclipse the File Explorer View will throw an error.
 Discussions are underway on the mailing list ([view
@@ -22,7 +20,7 @@ Workaround: Download the "Remote System Explorer" plugin here: [http://downlo
 ad.eclipse.org/dsdp/tm/downloads/](http://download.eclipse.org/dsdp/tm/downloa
 ds/)
 
-### Plug-in "org.cfeclipse.cfml" version "1.3.1.6" referenced by this feature
+## Plug-in "org.cfeclipse.cfml" version "1.3.1.6" referenced by this feature
 is missing.
 
 Edit: C:\eclipse\plugins\org.cfeclipse.cfml_1.3.1.6\plugin.xml (modify the
@@ -30,45 +28,40 @@ path accordingly)
 
 The 3rd line should look like this:
 
-    
     <plugin
        id="org.cfeclipse.cfml"
        name="CFML Plug-in"
        version="1.3.1.5"
        provider-name="The CFEclipse Crew"
        class="org.cfeclipse.cfml.CFMLPlugin">
-    
 
 Change the version attribute value so it reflects the current version:
 
-    
     <plugin
        id="org.cfeclipse.cfml"
        name="CFML Plug-in"
        version="1.3.1.6"
        provider-name="The CFEclipse Crew"
        class="org.cfeclipse.cfml.CFMLPlugin">
-    
 
-### Missing tag-insight
+
+## Missing tag-insight
 
 Right click your project, and select 'Add Remove CFE Nature'.
 
-### Missing line numbers
+
+## Missing line numbers
 
 In your workspace, find file
 
-    
-    .metadata\.plugins\org.eclipse.core.runtime\.settings\org.cfeclipse.cfml.prefs 
-    
+    .metadata\.plugins\org.eclipse.core.runtime\.settings\org.cfeclipse.cfml.prefs
 
 If the file doesn't exist - copy and rename one of the other .prefs files.
 
 In _org.cfeclipse.cfml.prefs_ add a line with this text:
 
-    
     lineNumberRuler=true
-    
+
 
 ## Adobe ColdFusion Extensions for Eclipse
 
@@ -91,6 +84,4 @@ see:
 
   * [Adobe The Eclipse Extension Is Broken](http://www.thecrumb.com/2009/02/17/dear-adobe-the-eclipse-extension-is-broken/|Dear)
   * [Services Browser Work In Ganymede](http://mrmx.blogspot.com/2009/04/does-services-browser-work-in-ganymede.html|Does)
-
-
 
