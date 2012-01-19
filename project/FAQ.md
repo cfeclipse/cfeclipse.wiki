@@ -1,4 +1,3 @@
-
   1. About CFEclipse
     1. What is CFEclipse?
     2. Where can I get CFEclipse?
@@ -213,7 +212,7 @@ here](ColdFusion8-Syntax-Dictionaries)
 
 ### Setup my default browser?
 
-> You can set up [two different browsers](Setting-a-default-browser) for
+> You can set up [two different browsers](browser) for
 quickly viewing code
 
 ### Modify or add keyboard shortcuts?
