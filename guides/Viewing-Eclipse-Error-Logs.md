@@ -1,10 +1,8 @@
-
 If you are ever having trouble with Eclipse or any plugin such as CFEclipse
 you can always view the "Eclipse error log".
 
 The best way to view these is through Eclipse:
-
-_Window >> Show View >> Other >> PDE Runtime >> Error Log_
+`Window` > `Show View` > `Other` > `PDE Runtime` > `Error Log`
 
 (If you do not see "PDE Runtime" see "To Enable PDE Runtime" below)
 
@@ -32,18 +30,18 @@ your workbench. To enable the PDE capabilities:
 
 ### Eclipse 3.2+
 
-  1. Click Window > Preferences to open the Preferences window. 
-  2. Expand General in the left hand pane, and click Capabilities. 
-  3. Click Advanced... 
-  4. Expand Development 
-  5. Select "Plug-in Development" 
+  1. Click `Window` > `Preferences` to open the Preferences window. 
+  2. Expand `General` in the left hand pane, and click `Capabilities`. 
+  3. Click `Advanced`... 
+  4. Expand `Development` 
+  5. Select `Plug-in Development` 
   6. Click OK or Apply to apply your changes. 
 
 Verify "PDE Runtime" appears in the Show View list.
 
 ## Alternative Method:
 
-  * Help > About Eclipse SDK > Configuration Details 
+  * `Help` > `About Eclipse SDK` > `Configuration Details` 
   * From there, click the "view error log" button. this will load the error log in your web browser. 
 
 
