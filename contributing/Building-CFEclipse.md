@@ -4,8 +4,7 @@ This page gives instructions on how to build CFEclipse from source.
 
 You'll need to check out at least org.cfeclipse.cfml, org.cfeclipse.cfml.core
 and org.cfeclipse.cfml.feature from the source repository. The easiest thing
-to do may be to edit the Team Project Set found at [[Checking Out
-CFEclipse]] - if you don't want the entire tree (the
+to do may be to edit the Team Project Set found at [[Checking Out CFEclipse]] - if you don't want the entire tree (the
 full team set contains the update site, snipex.server, frameworks, etc.).
 
 ## Coding and Debugging
@@ -136,6 +135,6 @@ dictionary files, etc., later).
 Copy the resulting folders (plugin & feature) into their respective Eclipse
 locations (feature, and plugin folders).
 
-Start eclipse with the -clean option.
+[Start eclipse with the -clean option](clean-switch).
 
 You may want to remove or disable any previous versions of the plugin.
