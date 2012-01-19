@@ -16,9 +16,7 @@ thread](http://groups.google.com/group/cfeclipse-
 users/browse_thread/thread/fbf7c411097da216?hl=en)) to remove the File
 Explorer View from CFEclipse as it's been problematic since day 1.
 
-Workaround: Download the "Remote System Explorer" plugin here: [http://downlo
-ad.eclipse.org/dsdp/tm/downloads/](http://download.eclipse.org/dsdp/tm/downloa
-ds/)
+Workaround: Download the "Remote System Explorer" plugin here: <http://download.eclipse.org/dsdp/tm/downloads/>
 
 ## Plug-in "org.cfeclipse.cfml" version "1.3.1.6" referenced by this feature
 is missing.
