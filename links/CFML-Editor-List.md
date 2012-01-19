@@ -1,4 +1,4 @@
-This is a list of other editors which have support for CFML.
+This is a list of other editors which have support for CFML, and where to find the CFML syntax library.
 
   * Notepad++ [http://bigkidsdidit.co.uk/coldfusion-language-in-notepad](http://bigkidsdidit.co.uk/coldfusion-language-in-notepad)
   * Notepad++ [https://bitbucket.org/bbluemel/nppcoldfusion/overview](https://bitbucket.org/bbluemel/nppcoldfusion/overview)
@@ -17,4 +17,4 @@ This is a list of other editors which have support for CFML.
   * HTML Kit [http://www.chami.com/html-kit/plugins/Dir/ServerSideScripting/ColdFusion/](http://www.chami.com/html-kit/plugins/Dir/ServerSideScripting/ColdFusion/)
   * Ultraedit has a CFML language definition file. [Http://ultraedit.com](Http://ultraedit.com)
   * "E-TextEditor" (textmate for Windows) [http://www.e-texteditor.com/](http://www.e-texteditor.com/)
-  * TextPad [http://www.textpad.com/](http://www.textpad.com/) is a great text editor clip libaraires [http://www.textpad.com/add-ons/cliplibs.html](http://www.textpad.com/add-ons/cliplibs.html) (these are quite old) syntax highlighting [http://www.textpad.com/add-ons/syna2g.html](http://www.textpad.com/add-ons/syna2g.html) (these are quite old) 
+  * TextPad [http://www.textpad.com/](http://www.textpad.com/) is a great text editor with [clip libraries](http://www.textpad.com/add-ons/cliplibs.html) and [syntax highlighting](http://www.textpad.com/add-ons/syna2g.html) (though these are both quite old) 
