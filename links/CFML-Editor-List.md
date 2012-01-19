@@ -1,20 +1,19 @@
-This is a list of other editors which have support for CFML, and where to find the CFML syntax library.
+This is a list of other (non-Eclipse) editors which have support for CFML, plus a link to the CFML syntax library.
 
-  * Notepad++ [http://bigkidsdidit.co.uk/coldfusion-language-in-notepad](http://bigkidsdidit.co.uk/coldfusion-language-in-notepad)
-  * Notepad++ [https://bitbucket.org/bbluemel/nppcoldfusion/overview](https://bitbucket.org/bbluemel/nppcoldfusion/overview)
-  * 1stPage [http://www.evrsoft.com/1stpage2_features.shtml](http://www.evrsoft.com/1stpage2_features.shtml)
-  * Komodo [http://www.we3geeks.org/komodo-cfml/](http://www.we3geeks.org/komodo-cfml/)
-  * Gedit [http://robrohan.com/2009/04/28/cfml-in-gedit-the-ubuntu-text-editor/](http://robrohan.com/2009/04/28/cfml-in-gedit-the-ubuntu-text-editor/)
-  * vim [http://www.vim.org/scripts/script.php?script_id=1722](http://www.vim.org/scripts/script.php?script_id=1722) (not updated in awhile) 
-  * jEdit [http://community.jedit.org/cgi-bin/TWiki/view/Main/PluginsOverview](http://community.jedit.org/cgi-bin/TWiki/view/Main/PluginsOverview)
-  * IntelliJ IDEA [http://www.compoundtheory.com/?action=displayPost&ID=498](http://www.compoundtheory.com/?action=displayPost&ID=498)
-  * Espresso with a CFML Sugar [http://code.google.com/p/espresso-cfml-sugar/](http://code.google.com/p/espresso-cfml-sugar/)
-  * Panic's Coda [http://www.panic.com/](http://www.panic.com/)
-  * skEdit [http://www.beforedawnsolutions.com/applications/skedit](http://www.beforedawnsolutions.com/applications/skedit)
-  * Afae [http://robrohan.com/projects/afae/](http://robrohan.com/projects/afae/)
-  * TextMate [http://wiki.macromates.com/textmate/show/ColdFusion.html](http://wiki.macromates.com/textmate/show/ColdFusion.html)
-  * emacs [http://www.emacswiki.org/emacs/ColdFusionMode](http://www.emacswiki.org/emacs/ColdFusionMode)
-  * HTML Kit [http://www.chami.com/html-kit/plugins/Dir/ServerSideScripting/ColdFusion/](http://www.chami.com/html-kit/plugins/Dir/ServerSideScripting/ColdFusion/)
-  * Ultraedit has a CFML language definition file. [Http://ultraedit.com](Http://ultraedit.com)
-  * "E-TextEditor" (textmate for Windows) [http://www.e-texteditor.com/](http://www.e-texteditor.com/)
-  * TextPad [http://www.textpad.com/](http://www.textpad.com/) is a great text editor with [clip libraries](http://www.textpad.com/add-ons/cliplibs.html) and [syntax highlighting](http://www.textpad.com/add-ons/syna2g.html) (though these are both quite old) 
+  * 1stPage       <http://www.evrsoft.com/1stpage2_features.shtml>
+  * Afae          <http://robrohan.com/projects/afae/>
+  * emacs         <http://www.emacswiki.org/emacs/ColdFusionMode>
+  * Espresso      <http://code.google.com/p/espresso-cfml-sugar/>
+  * E-TextEditor  <http://www.e-texteditor.com/>
+  * Gedit         <http://robrohan.com/2009/04/28/cfml-in-gedit-the-ubuntu-text-editor/>
+  * HTML Kit      <http://www.chami.com/html-kit/plugins/Dir/ServerSideScripting/ColdFusion/>
+  * IntelliJ IDEA <http://www.compoundtheory.com/?action=displayPost&ID=498>
+  * jEdit         <http://community.jedit.org/cgi-bin/TWiki/view/Main/PluginsOverview>
+  * Komodo        <http://www.we3geeks.org/komodo-cfml/>
+  * Notepad++     <http://bigkidsdidit.co.uk/coldfusion-language-in-notepad> and <https://bitbucket.org/bbluemel/nppcoldfusion/overview>
+  * Panic's Coda  <http://www.panic.com/>
+  * skEdit        <http://www.beforedawnsolutions.com/applications/skedit>
+  * TextMate      <http://wiki.macromates.com/textmate/show/ColdFusion.html>
+  * TextPad       <http://www.textpad.com/> is a great text editor with [clip libraries](http://www.textpad.com/add-ons/cliplibs.html) and [syntax highlighting](http://www.textpad.com/add-ons/syna2g.html) (though these are both quite old) 
+  * Ultraedit     <http://ultraedit.com>
+  * vim           <http://www.vim.org/scripts/script.php?script_id=1722> (not updated in a while) 
