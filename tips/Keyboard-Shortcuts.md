@@ -1,245 +1,223 @@
-
-To modify existing key bindings goto: _Window > Preferences > General > Keys_
+To modify existing key bindings goto: `Window` > `Preferences` > `General` > `Keys`
 
 Printer friendly version: [@Google
 Docs](http://docs.google.com/Doc?id=ddshphvt_49gzwsm6)
 
   * A nice list of general Eclipse shortcuts can be found here: [http://bristle.com/Tips/Eclipse.htm](http://bristle.com/Tips/Eclipse.htm)
-  * [Top 6 underused Eclipse shortcuts for CFEclipse](http://www.henke.ws/machblog/index.cfm?event=showEntry&entryId=E6426A21-19B9-BA51-EE61D9CD9814C4F1) (Mike Henke) 
-  * [CFEclipse keyboard shortcuts](http://www.aliaspooryorik.com/blog/index.cfm/e/posts.details/post/cfeclipse-keyboard-shortcuts-105) (John Whish) 
+  * [Top 6 underused Eclipse shortcuts for CFEclipse](http://www.henke.ws/machblog/index.cfm?event=showEntry&entryId=E6426A21-19B9-BA51-EE61D9CD9814C4F1) (Mike Henke)
+  * [CFEclipse keyboard shortcuts](http://www.aliaspooryorik.com/blog/index.cfm/e/posts.details/post/cfeclipse-keyboard-shortcuts-105) (John Whish)
 
-### Key Shortcuts
+## Key Shortcuts
 
-Ctrl+Shift+L
+<dl>
+<dt>Ctrl+Shift+L
+<dd>Key Assist (dialog windows)
 
-Key Assist (dialog windows)
+<dt>Alt+Shift+Q
+<dd>Show View
+</dl>
 
-Alt+Shift+Q
+## Function Keys
 
-Show View
+<dl>
 
-### Function Keys
+<dt>F1
+<dd>Tag/function reference at: [http://www.cfdocs.org](http://www.cfdocs.org)
 
-F1
+<dt>F5
+<dd>Refresh browser view
 
-Tag/function reference at: [http://www.cfdocs.org](http://www.cfdocs.org)
+<dt>F8
+<dd>Scribble pad
 
-F5
+<dt>Ctrl+F5
+<dd>Reload Dictionaries
 
-Refresh browser view
+<dt>Ctrl+F6
+<dd>Switch Editor
 
-F8
+<dt>Ctrl+F7
+<dd>Switch View
 
-Scribble pad
+<dt>Ctrl+F8
+<dd>Switch Perspective
+</dl>
 
-Ctrl+F5
+## Comments
 
-Reload Dictionaries
+<dl>
+<dt>Ctrl+Shift+M
+<dd>ColdFusion Comment `<!--- --->`
 
-Ctrl+F6
+<dt>Ctrl+Shift+C
+<dd>Context sensitive comment
+</dl>
 
-Switch Editor
+## Surround Selection
 
-Ctrl+F7
+<dl>
 
-Switch View
+<dt>Ctrl+Shift+H
+<dd><code>#</code> Pound/hash marks <code>#</code>
 
-Ctrl+F8
+<dt>Ctrl+'
+<dd><code>'</code> Single quotes <code>'</code>
 
-Switch Perspective
+<dt>Ctrl+"
+<dd><code>"</code> Double quotes <code>"</code>
 
-### Comments
+<dt>Ctrl+Shift+O
+<dd><code>&lt;cfoutput>&lt;/cfoutput></code>
 
-Ctrl+Shift+M
+<dt>Ctrl+Shift+D
+<dd><code>&lt;cfdump var="##"></code>
 
-ColdFusion Comment <!--- --->
+<dt>Ctrl+Shift+R
+<dd><code>&lt;cfscript>&lt;/cfscript></code>
 
-Ctrl+Shift+C
+</dl>
 
-Context sensitive comment
+## Insert
 
-### Surround Selection
+<dl>
 
-Ctrl+Shift+H
+<dt>Ctrl+Enter
+<dd><code>&lt;br/></code>
 
-# Pound/hash marks #
+<dt>Ctrl+Shift+Space
+<dd><code>&amp;nbsp;</code>
 
-Ctrl+'
+<dt>Ctrl+Shift+P
+<dd><code>&lt;p>&lt;/p></code>
 
-' Single quotes '
+<dt>Ctrl+I
+<dd><code>&lt;em>&lt;/em></code>
 
-Ctrl+"
+<dt>Ctrl+B
+<dd><code>&lt;strong>&lt;/strong></code>
 
-" Double quotes "
+</dl>
 
-Ctrl+Shift+O
+## Editing
 
-<cfoutput></cfoutput>
+<dl>
 
-Ctrl+Shift+D
+<dt>Alt+Up or Alt+Down arrow
+<dd>Moves the current line up or down
 
-<cfdump var="##">
+<dt>Ctrl+Alt+Up or Ctrl+Alt+Down arrow
+<dd>Duplicates line above or below current line
 
-Ctrl+Shift+R
+<dt>Shift+Enter
+<dd>Insert line below current line
 
-<cfscript></cfscript>
+<dt>Ctrl+Shift+Enter
+<dd>Insert line above current line
 
-### Insert
+<dt>Ctrl+D
+<dd>Deletes current line
 
-Ctrl+Enter
+<dt>Ctrl+Delete
+<dd>Delete next word
 
-<br/>
+<dt>Ctrl+Backspace
+<dd>Delete previous word
 
-Ctrl+Shift+Space
+<dt>Ctrl+Shift+Delete
+<dd>Delete to end of line
 
-&nbsp;
+</dl>
 
-Ctrl+Shift+P
+## Search/Find
 
-<p></p>
+<dl>
 
-Ctrl+I
+<dt>Ctrl+H
+<dd>Search
 
-<em></em>
+<dt>Ctrl+F
+<dd>Find
 
-Ctrl+B
+<dt>Ctrl+K
+<dd>Find next
 
-<strong></strong>
+<dt>Ctrl+Shift+K
+<dd>Find previous
 
-### Editing
+</dl>
 
-Alt+Up or Alt+Down arrow
+## Browsing
 
-Moves the current line up or down
+<dl>
 
-Ctrl+Alt+Up or Ctrl+Alt+Down arrow
+<dt>F12
+<dd>View current page in browser
 
-Duplicates line above or below current line
+<dt>Shift+F12
+<dd>View current page in secondary browser
 
-Shift+Enter
+<dt>F5
+<dd>Refresh internal browser
 
-Insert line below current line
+<dt>Shift+F5
+<dd>View current page in internal browser
 
-Ctrl+Shift+Enter
+<dt>Ctrl+Shift+F5
+<dd>View project root in internal browser
 
-Insert line above current line
+</dl>
 
-Ctrl+D
+## Windows / Navigation
 
-Deletes current line
+<dl>
 
-Ctrl+Delete
+<dt>Ctrl+Shift+R
+<dd>Opens the Open Resource (while in Navigator)
 
-Delete next word
-
-Ctrl+Backspace
-
-Delete previous word
-
-Ctrl+Shift+Delete
-
-Delete to end of line
-
-### Search/Find
-
-Ctrl+H
-
-Search
-
-Ctrl+F
-
-Find
-
-Ctrl+K
-
-Find next
-
-Ctrl+Shift+K
-
-Find previous
-
-### Browsing
-
-F12
-
-View current page in browser
-
-Shift+F12
-
-View current page in secondary browser
-
-F5
-
-Refresh internal browser
-
-Shift+F5
-
-View current page in internal browser
-
-Ctrl+Shift+F5
-
-View project root in internal browser
-
-### Windows / Navigation
-
-Ctrl+Shift+R
-
-Opens the Open Resource (while in Navigator)
-
-Ctrl+E
-
-List open files, then start typing the name and it should limit it to the ones
+<dt>Ctrl+E
+<dd>List open files, then start typing the name and it should limit it to the ones
 you want
 
-Ctrl+F6
+<dt>Ctrl+F6
+<dd>Tab back through open files
 
-Tab back through open files
+<dt>Ctrl+Shift+F6
+<dd>Tab forwards through open files
 
-Ctrl+Shift+F6
+<dt>Ctrl+M
+<dd>Maximize/Minimize Current window
 
-Tab forwards through open files
+<dt>Ctrl+HOME
+<dd>Go to beginning of document
 
-Ctrl+M
+<dt>Ctrl+END
+<dd>Go to end of document
 
-Maximize/Minimize Current window
+<dt>Ctrl+PageUp
+<dd>Go to next open document tab
 
-Ctrl+HOME
+<dt>Ctrl+PageDown
+<dd>Go to previous open document tab
 
-Go to beginning of document
+</dl>
 
-Ctrl+END
+## Miscellaneous
 
-Go to end of document
+<dl>
 
-Ctrl+PageUp
+<dt>Tab
+<dd>Indent code
 
-Go to next open document tab
+<dt>Shift+Tab
+<dd>Un-indent code
 
-Ctrl+PageDown
+<dt>Ctrl+L
+<dd>Goto line number
 
-Go to previous open document tab
+<dt>Ctrl+Q
+<dd>Repeat last tag
 
-### Miscellaneous
+<dt>Ctrl+Shift+Z
+<dd>Insert Color
 
-Tab
-
-Indent code
-
-Shift+Tab
-
-Un-indent code
-
-Ctrl+L
-
-Goto line number
-
-Ctrl+Q
-
-Repeat last tag
-
-Ctrl+Shift+Z
-
-Insert Color
-
-
-
+</dl>
