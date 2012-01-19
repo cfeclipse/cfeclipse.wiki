@@ -1,6 +1,4 @@
-Return to [[Toolbar View]].
-
-## CFML Basic Tools Menu
+# CFML Basic Tools Menu
 
 The CFML Basic Tools Menu Tab provides quick access to basic ColdFusion Tasks.
 
@@ -24,7 +22,7 @@ The CFML Basic Tools Menu Tab provides quick access to basic ColdFusion Tasks.
 
 Each Tool is explained in greater detail below.
 
-### Server Variables Tool
+<h3 id="server-variables-tool">Server Variables Tool</h3>
 
 TODO: write about Server Variables Tool
 
@@ -37,8 +35,7 @@ inserted into your document.
 
 The sections listed below provide a basic description of the <cfquery> tag, but 
 more in-depth information on the <cfquery> tag may be found at 
-[Livedocs](http://livedocs.macromedia.com/coldfusion/7/htmldocs/00000316.htm#1
-102316) or [CFQuickdocs](http://www.cfquickdocs.com/?getDoc=cfquery).
+[Livedocs](http://livedocs.macromedia.com/coldfusion/7/htmldocs/00000316.htm#1102316) or [CFQuickdocs](http://www.cfquickdocs.com/?getDoc=cfquery).
 
 Once clicked, the CFQuery Tool dialogue opens, providing three tabs for use in 
 query development plus a help tab which provides basic dialogue help. 
@@ -128,18 +125,17 @@ The Help Tab provides dialogue-specific help information:
 
 ### CFOutput Tool
 
-The CFOutput Tool provides a dialogue in which you may construct a <cfoutput>
+The CFOutput Tool provides a dialogue in which you may construct a `<cfoutput>`
 tag to be inserted into your document.
 
 ![CFOutput Tool](images/toolbar_cfml-basic_output.gif)
 
-> The sections listed below provide a basic description of the <cfoutput> tag.
+> The sections listed below provide a basic description of the `<cfoutput>` tag.
 
-Indepth information on the <cfoutput> tag may be found in the following
+In-depth information on the `<cfoutput>` tag may be found in the following
 resources:
 
-[Livedocs](http://livedocs.macromedia.com/coldfusion/7/htmldocs/00000309.htm#1
-101659)
+[Livedocs](http://livedocs.macromedia.com/coldfusion/7/htmldocs/00000309.htm#1101659)
 
 [CFQuickdocs](http://www.cfquickdocs.com/?getDoc=cfoutput)
 
@@ -147,10 +143,10 @@ Once clicked, the CFOutput Tool dialogue opens.
 
 ![CFOutput Dialogue](images/toolbar_cfml-basic_output_general.gif)
 
-The CFoutput dialogue provides one tab for use in constructing a <cfoutput>
+The CFoutput dialogue provides one tab for use in constructing a `<cfoutput>`
 tag plus a help tab which provides basic dialogue help.
 
-The availabe tabs include the following:
+The available tabs include the following:
 
   * General
   * Help
@@ -160,7 +156,7 @@ The availabe tabs include the following:
 ![General Tab](images/toolbar_cfml-basic_output_general.gif)
 
 The General Tab provides a series of text fields which allow the input of the
-following <cfoutput> tag attributes:
+following `<cfoutput>` tag attributes:
 
 **Query** (optional)
 
@@ -191,18 +187,17 @@ The Help Tab provides dialogue-specific help information:
 
 ### CFInsert Tool
 
-The CFInsert Tool provides a dialogue in which you may construct a <cfinsert>
+The CFInsert Tool provides a dialogue in which you may construct a `<cfinsert>`
 tag to be inserted into your document.
 
 ![CFInsert Tool](images/toolbar_cfml-basic_insert.gif)
 
-> The sections listed below provide a basic description of the <cfinsert> tag.
+> The sections listed below provide a basic description of the `<cfinsert>` tag.
 
-Indepth information on the <cfinsert> tag may be found in the following
+In-depth information on the `<cfinsert>` tag may be found in the following
 resources:
 
-[Livedocs](http://livedocs.macromedia.com/coldfusion/7/htmldocs/00000280.htm#1
-100472)
+[Livedocs](http://livedocs.macromedia.com/coldfusion/7/htmldocs/00000280.htm#1100472)
 
 [CFQuickdocs](http://www.cfquickdocs.com/?getDoc=cfinsert)
 
@@ -210,10 +205,10 @@ Once clicked, the CFInsert Tool dialogue opens.
 
 ![CFInsert Dialogue](images/toolbar_cfml-basic_insert_general.gif)
 
-The CFInsert dialogue provides one tab for use in constructing a <cfinsert>
+The CFInsert dialogue provides one tab for use in constructing a `<cfinsert>`
 tag plus a help tab which provides basic dialogue help.
 
-The availabe tabs include the following:
+The available tabs include the following:
 
   * General
   * Help
@@ -223,7 +218,7 @@ The availabe tabs include the following:
 ![General Tab](images/toolbar_cfml-basic_insert_general.gif)
 
 The General Tab provides a series of text fields which allow the input of the
-following <cfinsert> tag attributes:
+following `<cfinsert>` tag attributes:
 
 **Datasource** (required)
 
@@ -258,18 +253,17 @@ The Help Tab provides dialogue-specific help information:
 
 ### CFUpdate Tool
 
-The CFUpdate Tool provides a dialogue in which you may construct a <cfupdate>
+The CFUpdate Tool provides a dialogue in which you may construct a `<cfupdate>`
 tag to be inserted into your document.
 
 ![CFUpdate Tool](images/toolbar_cfml-basic_update.gif)
 
-> The sections listed below provide a basic description of the <cfupdate> tag.
+> The sections listed below provide a basic description of the `<cfupdate>` tag.
 
-Indepth information on the <cfinsert> tag may be found in the following
+In-depth information on the `<cfinsert>` tag may be found in the following
 resources:
 
-[Livedocs](http://livedocs.macromedia.com/coldfusion/7/htmldocs/00000350.htm#1
-104662)
+[Livedocs](http://livedocs.macromedia.com/coldfusion/7/htmldocs/00000350.htm#1104662)
 
 [CFQuickdocs](http://www.cfquickdocs.com/?getDoc=cfupdate)
 
@@ -277,10 +271,10 @@ Once clicked, the CFUpdate Tool dialogue opens.
 
 ![CFUpdate Dialogue](images/toolbar_cfml-basic_update_general.gif)
 
-The CFUpdate dialogue provides one tab for use in constructing a <cfupdate>
+The CFUpdate dialogue provides one tab for use in constructing a `<cfupdate>`
 tag plus a help tab which provides basic dialogue help.
 
-The availabe tabs include the following:
+The available tabs include the following:
 
   * General
   * Help
@@ -290,7 +284,7 @@ The availabe tabs include the following:
 ![General Tab](images/toolbar_cfml-basic_update_general.gif)
 
 The General Tab provides a series of text fields which allow the input of the
-following <cfupdate> tag attributes:
+following `<cfupdate>` tag attributes:
 
 **Datasource** (required)
 
@@ -325,18 +319,17 @@ The Help Tab provides dialogue-specific help information:
 
 ### CFTable Tool
 
-The CFTable Tool provides a dialogue in which you may construct a <cftable>
+The CFTable Tool provides a dialogue in which you may construct a `<cftable>`
 tag to be inserted into your document.
 
 ![CFTable Tool](images/toolbar_cfml-basic_table.gif)
 
-> The sections listed below provide a basic description of the <cftable> tag.
+> The sections listed below provide a basic description of the `<cftable>` tag.
 
-Indepth information on the <cftable> tag may be found in the following
+In-depth information on the `<cftable>` tag may be found in the following
 resources:
 
-[Livedocs](http://livedocs.macromedia.com/coldfusion/7/htmldocs/00000340.htm#1
-1038852)
+[Livedocs](http://livedocs.macromedia.com/coldfusion/7/htmldocs/00000340.htm#11038852)
 
 [CFQuickdocs](http://www.cfquickdocs.com/?getDoc=cftable)
 
@@ -344,10 +337,10 @@ Once clicked, the CFTable Tool dialogue opens.
 
 ![CFTable Dialogue](images/toolbar_cfml-basic_table_general.gif)
 
-The CFTable dialogue provides one tab for use in constructing a <cftable> tag
+The CFTable dialogue provides one tab for use in constructing a `<cftable>` tag
 plus a help tab which provides basic dialogue help.
 
-The availabe tabs include the following:
+The available tabs include the following:
 
   * General
   * Help
@@ -357,7 +350,7 @@ The availabe tabs include the following:
 ![General Tab](images/toolbar_cfml-basic_table_general.gif)
 
 The General Tab provides a series of text fields which allow the input of the
-following <cftable> tag attributes:
+following `<cftable>` tag attributes:
 
 **Query** (required)
 
@@ -381,7 +374,7 @@ following <cftable> tag attributes:
 
 **Colheaders** (optional)
 
-> Use to display column heads - requires <cfcol> tag header attribute
+> Use to display column heads - requires `<cfcol>` tag header attribute
 definition.
 
 **Htmltable** (optional)
@@ -405,14 +398,13 @@ The CFInclude Tool provides a dialogue in which you may construct a
 
 ![CFInclude Tool](images/toolbar_cfml-basic_include.gif)
 
-> The sections listed below provide a basic description of the <cfinclude>
+> The sections listed below provide a basic description of the `<cfinclude>`
 tag.
 
-Indepth information on the <cfinclude> tag may be found in the following
+In-depth information on the `<cfinclude>` tag may be found in the following
 resources:
 
-[Livedocs](http://livedocs.macromedia.com/coldfusion/7/htmldocs/00000277.htm#1
-100248)
+[Livedocs](http://livedocs.macromedia.com/coldfusion/7/htmldocs/00000277.htm#1100248)
 
 [CFQuickdocs](http://www.cfquickdocs.com/?getDoc=cfinclude)
 
@@ -420,10 +412,10 @@ Once clicked, the CFInclude Tool dialogue opens.
 
 ![CFInclude Dialogue](images/toolbar_cfml-basic_include_general.gif)
 
-The CFInclude dialogue provides one tab for use in constructing a <cfinclude>
+The CFInclude dialogue provides one tab for use in constructing a `<cfinclude>`
 tag plus a help tab which provides basic dialogue help.
 
-The availabe tabs include the following:
+The available tabs include the following:
 
   * General
   * Help
@@ -433,7 +425,7 @@ The availabe tabs include the following:
 ![General Tab](images/toolbar_cfml-basic_include_general.gif)
 
 The General Tab provides a single text field which allows the input of the
-following <cfinclude> tag attributes:
+following `<cfinclude>` tag attributes:
 
 **Template** (required)
 
@@ -452,14 +444,13 @@ The CFLocation Tool provides a dialogue in which you may construct a
 
 ![CFLocation Tool](images/toolbar_cfml-basic_location.gif)
 
-> The sections listed below provide a basic description of the <cflocation>
+> The sections listed below provide a basic description of the `<cflocation>`
 tag.
 
-Indepth information on the <cflocation> tag may be found in the following
+In-depth information on the `<cflocation>` tag may be found in the following
 resources:
 
-[Livedocs](http://livedocs.macromedia.com/coldfusion/7/htmldocs/00000284.htm#1
-100753)
+[Livedocs](http://livedocs.macromedia.com/coldfusion/7/htmldocs/00000284.htm#1100753)
 
 [CFQuickdocs](http://www.cfquickdocs.com/?getDoc=cflocation)
 
@@ -468,9 +459,9 @@ Once clicked, the CFLocation Tool dialogue opens.
 ![CFLocation Dialogue](images/toolbar_cfml-basic_location_general.gif)
 
 The CFLocation dialogue provides one tab for use in constructing a
-<cflocation> tag plus a help tab which provides basic dialogue help.
+`<cflocation>` tag plus a help tab which provides basic dialogue help.
 
-The availabe tabs include the following:
+The available tabs include the following:
 
   * General
   * Help
@@ -480,7 +471,7 @@ The availabe tabs include the following:
 ![General Tab](images/toolbar_cfml-basic_location_general.gif)
 
 The General Tab provides a series of text field which allow the input of the
-following <cflocation> tag attributes:
+following `<cflocation>` tag attributes:
 
 **URL** (required)
 
@@ -499,32 +490,31 @@ The Help Tab provides dialogue-specific help information:
 
 ### CFSet Tool
 
-The CFSet Tool automatically creates a <cfset; tag to be inserted into your
+The CFSet Tool automatically creates a `<cfset>` tag to be inserted into your
 document.
 
 ![CFSet Tool](images/toolbar_cfml-basic_set.gif)
 
-> The sections listed below provide a basic description of the <cfset> tag.
+> The sections listed below provide a basic description of the `<cfset>` tag.
 
-Indepth information on the <cfset> tag may be found in the following
+In-depth information on the `<cfset>` tag may be found in the following
 resources:
 
-[Livedocs](http://livedocs.macromedia.com/coldfusion/6.1/htmldocs/tags-
-pc5.htm#wp1103445)
+[Livedocs](http://livedocs.macromedia.com/coldfusion/6.1/htmldocs/tags-pc5.htm#wp1103445)
 
 [CFQuickdocs](http://www.cfquickdocs.com/?getDoc=cfset)
 
 Once clicked, the CFLocation Tool dialogue opens. The dialogue takes no
-attributes and simply inserts the <cfset> tag into your document.
+attributes and simply inserts the `<cfset>` tag into your document.
 
-The <cfset> tag accepts the following attributes (manually entered in editor):
+The `<cfset>` tag accepts the following attributes (manually entered in editor):
 
   * Var (optional)
   * Variable_name (required)
 
 The CFSet dialogue provides one help tab which provides basic dialogue help.
 
-The availabe tabs include the following:
+The available tabs include the following:
 
   * Help
 
@@ -536,18 +526,17 @@ The Help Tab provides dialogue-specific help information:
 
 ### CFParam Tool
 
-The CFParam Tool provides a dialogue in which you may construct a <cfparam>
+The CFParam Tool provides a dialogue in which you may construct a `<cfparam>`
 tag to be inserted into your document.
 
 ![CFParam Tool](images/toolbar_cfml-basic_param.gif)
 
-> The sections listed below provide a basic description of the <cfparam> tag.
+> The sections listed below provide a basic description of the `<cfparam>` tag.
 
-Indepth information on the <cfparam> tag may be found in the following
+In-depth information on the `<cfparam>` tag may be found in the following
 resources:
 
-[Livedocs](http://livedocs.macromedia.com/coldfusion/6.1/htmldocs/tags-b13.htm
-#wp1101730)
+[Livedocs](http://livedocs.macromedia.com/coldfusion/6.1/htmldocs/tags-b13.htm#wp1101730)
 
 [CFQuickdocs](http://www.cfquickdocs.com/?getDoc=cfparam)
 
@@ -555,10 +544,10 @@ Once clicked, the CFParam Tool dialogue opens.
 
 ![CFParam Dialogue](images/toolbar_cfml-basic_param_general.gif)
 
-The CFParam dialogue provides one tab for use in constructing a <cfparam> tag
+The CFParam dialogue provides one tab for use in constructing a `<cfparam>` tag
 plus a help tab which provides basic dialogue help.
 
-The availabe tabs include the following:
+The available tabs include the following:
 
   * General
   * Help
@@ -568,7 +557,7 @@ The availabe tabs include the following:
 ![General Tab](images/toolbar_cfml-basic_param_general.gif)
 
 The General Tab provides a series of text field which allow the input of the
-following <cfparam> tag attributes:
+following `<cfparam>` tag attributes:
 
 **Name** (required)
 
@@ -590,18 +579,17 @@ The Help Tab provides dialogue-specific help information:
 
 ### CFDump Tool
 
-The CFDump Tool provides a dialogue in which you may construct a <cfdump> tag
+The CFDump Tool provides a dialogue in which you may construct a `<cfdump>` tag
 to be inserted into your document.
 
 ![CFDump Tool](images/toolbar_cfml-basic_dump.gif)
 
-> The sections listed below provide a basic description of the <cfdump> tag.
+> The sections listed below provide a basic description of the `<cfdump>` tag.
 
-Indepth information on the <cfdump> tag may be found in the following
+In-depth information on the `<cfdump>` tag may be found in the following
 resources:
 
-[Livedocs](http://livedocs.macromedia.com/coldfusion/6.1/htmldocs/tags-p21.htm
-#wp1734655)
+[Livedocs](http://livedocs.macromedia.com/coldfusion/6.1/htmldocs/tags-p21.htm#wp1734655)
 
 [CFQuickdocs](http://www.cfquickdocs.com/?getDoc=cfdump)
 
@@ -609,10 +597,10 @@ Once clicked, the CFDump Tool dialogue opens.
 
 ![CFDump Dialogue](images/toolbar_cfml-basic_dump_general.gif)
 
-The CFDump dialogue provides one tab for use in constructing a <cfdump> tag
+The CFDump dialogue provides one tab for use in constructing a `<cfdump>` tag
 plus a help tab which provides basic dialogue help.
 
-The availabe tabs include the following:
+The available tabs include the following:
 
   * General
   * Help
@@ -622,7 +610,7 @@ The availabe tabs include the following:
 ![General Tab](images/toolbar_cfml-basic_dump_general.gif)
 
 The General Tab provides a series of text field which allow the input of the
-following <cfdump> tag attributes:
+following `<cfdump>` tag attributes:
 
 **Var** (required)
 
@@ -652,13 +640,11 @@ Selected items will automatically be wrapped in comments.
 
 > The sections listed below provide a basic description of CFML comments.
 
-Indepth information on CFML comments may be found in the following resources:
+In-depth information on CFML comments may be found in the following resources:
 
-[Livedocs](http://livedocs.macromedia.com/coldfusion/6.1/htmldocs/elemen25.htm
-#wp2736104)
+[Livedocs](http://livedocs.macromedia.com/coldfusion/6.1/htmldocs/elemen25.htm#wp2736104)
 
-There is no comment dialogue, the tool simply inserts the comment into your
-document.
+There is no comment dialogue, the tool simply inserts the comment into your document.
 
 ### Surround with Hash Signs Tool
 
@@ -669,11 +655,11 @@ into a domcument. Selected items will automatically be wrapped in hash signs.
 
 > The sections listed below provide a basic description of CFML Hash signs.
 
-Indepth information on Hash signs may be found in the following resources:
+In-depth information on Hash signs may be found in the following resources:
 
-[Livedocs](http://livedocs.macromedia.com/coldfusion/6.1/htmldocs/elemen26.htm
-#wp2765417)
+[Livedocs](http://livedocs.macromedia.com/coldfusion/6.1/htmldocs/elemen26.htm#wp2765417)
 
 There is no Hash sign dialogue, the tool simply inserts the Hash signs into
 your document.
 
+Return to [[Toolbar View]].
