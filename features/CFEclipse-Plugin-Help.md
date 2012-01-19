@@ -1,13 +1,13 @@
 This page is for content editors to add information to the delivered
 help with CFEclipse.
 
-  * General Usage 
-    * [[GettingStarted]]
+  * [[General Usage]]
+    * [[Getting Started]]
       * [[Creating a CFML Project]]
       * [[Adding CFML Files]]
       * [[Help Files]]
-    * Perspectives 
-    * Views 
+    * [[Perspectives]]
+    * [[Views]]
       * [[Toolbar View]]
       * [[Dictionary View]]
       * [[Snippet View]]
