@@ -1,12 +1,11 @@
-
-
-  * CFUnit 
+CFEclipse comes with some optional extra plugins:
+  * MXUnit
   * CF Framework Explorer 
 
-To install:
+If you did not install these when you installed CFEclipse, you can do so as follows:
 
   1. Open CFEclipse 
-  2. Help > Software Updates > Find and Install 
+  2. `Help` > `Software Updates` > `Find and Install `
   3. Search for new features to install 
   4. Check 'CFEclipse' 
   5. Click Finish 
@@ -17,6 +16,3 @@ To install:
   10. Agree to the license agreement 
   11. Click Next 
   12. Click Finish 
-
-
-
