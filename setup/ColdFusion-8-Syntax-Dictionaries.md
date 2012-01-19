@@ -1,4 +1,3 @@
-
 The syntax dictionaries are used to allow CF syntax checking within Eclipse. A
 dictionary should also exist for previous versions. (someone edit this to
 provide more detail please! I am punting here!)
