@@ -322,8 +322,9 @@ This would prompt you to enter a date:
     
 
 ### See Also
-[[Snip Tree View]]
-[[SnipEx]]
+
+* [[Snip Tree View]]
+* [[SnipEx]]
 
 
 ### References
