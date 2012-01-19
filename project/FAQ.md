@@ -1,5 +1,4 @@
 
-
   1. About CFEclipse
     1. What is CFEclipse?
     2. Where can I get CFEclipse?
@@ -26,7 +25,7 @@
     11. Work with FTP / without a project ?
     12. Use CF Unit or the CF Framework Explorer?
     13. View a file in split screen (like in CFStudio)?
-    14. Enable !ColdFusion 8 syntax dictionaries?
+    14. Enable ColdFusion 8 syntax dictionaries?
     15. Enable line numbers?
     16. Setup my default browser?
     17. Modify or add keyboard shortcuts?
@@ -77,21 +76,21 @@ two.
 
 ### What does it do that HomeSite doesn't do?
 
-  * Features it gets from the Eclipse platform: 
-    * Runs on all 3 major operating systems (Linux, MacOS and Windows). 
-    * Supports revision control systems such as SVN and CVS in a natural and well integrated way. 
-    * Includes Ant which can automate many of your everyday tasks. 
+  * Features it gets from the Eclipse platform:
+    * Runs on all 3 major operating systems (Linux, MacOS and Windows).
+    * Supports revision control systems such as SVN and CVS in a natural and well integrated way.
+    * Includes Ant which can automate many of your everyday tasks.
     * Supports many other [third-party plugins](http://www.eclipseplugincentral.com/)
 
 ### How does CFEclipse make me more productive?
 
-  * Wizards for common tasks such as creating a CFC. 
-  * Code Insight 
-  * [[Code Folding]] 
-  * [Snippets for common coding tasks](code-snippets) 
-  * Task List 
-  * Tag Completion 
-  * Syntax Highlighting 
+  * Wizards for common tasks such as creating a CFC.
+  * [[Code Insight ]]
+  * [[Code Folding]]
+  * [Snippets for common coding tasks](code-snippets)
+  * [[Task List]]
+  * [[Tag Completion]]
+  * [[Syntax Highlighting]]
   * Also see: [[Other Useful Plugins]]
 
 * * *
@@ -105,14 +104,12 @@ More info can be found on the [Adobe ColdFusion
 website](http://www.adobe.com/products/coldfusion/).
 
 ### How is ColdFusion Builder different than CFEclipse?
-
 Please have a look at the [features list of ColdFusion Builder](http://www.ad
 obe.com/products/coldfusion/cfbuilder/features/?view=topfeatures?promoid=FCRSO
 ) for more information about that.
 
 ### Was the CFEclipse team involved with the development of ColdFusion
 Builder?
-
 Adobe has consulted Mark Drew during the development of ColdFusion Builder.
 
 * * *
@@ -140,7 +137,7 @@ configured correctly first so CFEclipse knows what the URL for the file is.
 
 In 1.3.5 this was turned on by default. It is easy to disable.
 
-  * Window > Preferences > CFEclipse > Editor - Uncheck the "Show print margin" option. 
+`Window` > `Preferences` > `CFEclipse` > `Editor` - Uncheck the "Show print margin" option.
 
 ### Right-click on a .cfm file in Windows Explorer and have it open in CFEclipse?
 
@@ -149,6 +146,8 @@ around 'projects' and not around single file operations. Mark Drew has a good
 [blog entry explaining this
 behavior](http://www.markdrew.co.uk/blog/index.cfm/2007/1/26/Ask-Mark-Why-you-
 cant-edit-files-in-CFEclipse-from-straight-from-Windows-Explorer).
+
+However, see the [[CFEclipseCall]] which helps to add this functionality.
 
 ### Is there a pop-up tag editor in CFEclipse that is vaguely like CFS / HS?
 
@@ -163,9 +162,9 @@ value: 999 (time is in milliseconds).
 
 ### Turn ON tag insight
 
-  * Make sure you insight delay (see above) is set to an appropriate value. 
-  * You may also invoke insight by holding down the CTRL key while hitting the space bar. 
-  * See [[Troubleshooting]] tips if tag insight is still not working. 
+  * Make sure you insight delay (see above) is set to an appropriate value.
+  * You may also invoke insight by holding down the CTRL key while hitting the space bar.
+  * See [[Troubleshooting]] tips if tag insight is still not working.
 
 ### Which versions of ColdFusion is tag insight available for?
 
@@ -180,7 +179,7 @@ complete list of language dictionaries can be found here :
 Builder (even from the trial version of Flex Builder) then this feature works
 well with CFEclipse.
 
-  * [!ColdFusion 8 Extensions for Eclipse](http://www.adobe.com/support/coldfusion/downloads.html#cfdevtools) - This collection of plugins adds the ColdFusion 8 code debugger, code wizards, RDS capabilities and more to Adobe Flex Builder or Eclipse. 
+  * [ColdFusion 8 Extensions for Eclipse](http://www.adobe.com/support/coldfusion/downloads.html#cfdevtools) - This collection of plugins adds the ColdFusion 8 code debugger, code wizards, RDS capabilities and more to Adobe Flex Builder or Eclipse.
 
 ### Work with FTP / without a project ?
 
@@ -200,17 +199,17 @@ Also see [[Other Useful Plugins]]
 You can view the same file in the top editor and in the bottom editor (this
 isn't a true 'split view' but is as close as you can get in Eclipse):
 
-  1. with a file open, right click on its tab and select "new editor" 
+  1. with a file open, right click on its tab and select "new editor"
   2. take the new tab and drag it all the way to the bottom of your screen Also see [Split Screen In Eclipse](http://www.amcomtech.net/client/index.cfm/2009/1/16/Split-Screen-View-in-Eclipse)
 
-### Enable !ColdFusion 8 syntax dictionaries?
+### Enable ColdFusion 8 syntax dictionaries?
 
 > You simply need to download the new dictionary files - [more info
 here](ColdFusion8-Syntax-Dictionaries)
 
 ### Enable line numbers?
 
-> Enabling [[line numbers]] is a two part process.
+> [[Enabling line numbers]] is a two part process.
 
 ### Setup my default browser?
 
@@ -256,16 +255,16 @@ convert to Dreamweaver - then import into CFEclipse: see [[Converting Homesite S
 
 ### Uninstall or disable to CFEclipse plugin?
 
-  1. Help > Software Updates > Manage Configuration 
-  2. Expand Eclipse SDK > C:\eclipse 
-  3. Right click on "CFEclipse (including CFUnit and Frameworks) 1.3.x.x 
+  1. `Help` > `Software Updates` > `Manage Configuration `
+  2. Expand Eclipse SDK > C:\eclipse
+  3. Right click on "CFEclipse (including MXUnit and Frameworks) 1.3.x.x
 
 There should be a choice to 'disable' and 'uninstall'.
 
-### Use the !DocShare feature in Eclipse to share editing
+### Use the DocShare feature in Eclipse to share editing
 
   * See the Eclipse site for an explanation on [DocShare](http://wiki.eclipse.org/DocShare_Plugin)
-  * CFEclipse 1.3.3.x adds support for shared editing 
+  * CFEclipse 1.3.3.x adds support for shared editing
 
 * * *
 
@@ -277,7 +276,7 @@ There should be a choice to 'disable' and 'uninstall'.
 
 ### Known Issues
 
-> See the [[Known Issues] page for workarounds to common
+> See the [[Known Issues]] page for workarounds to common
 problems.
 
 ### I've found a bug! What now?
@@ -305,10 +304,7 @@ install to the file, as in
 > Note that the -vm arg must be before the -vmargs (if any). See also
 [[Command Line Switches]].
 
-> If you continue to experience problems - send an email to the
+If you continue to experience problems - send an email to the
 [[Mailing Lists]] and see if someone can help - see the
 [[reporting bugs]] page on useful information you can
 provide when asking for help.
-
-
-
