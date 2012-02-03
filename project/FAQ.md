@@ -103,13 +103,11 @@ More info can be found on the [Adobe ColdFusion
 website](http://www.adobe.com/products/coldfusion/).
 
 ### How is ColdFusion Builder different than CFEclipse?
-Please have a look at the [features list of ColdFusion Builder](http://www.ad
-obe.com/products/coldfusion/cfbuilder/features/?view=topfeatures?promoid=FCRSO
+Please have a look at the [features list of ColdFusion Builder](http://www.adobe.com/products/coldfusion/cfbuilder/features/?view=topfeatures?promoid=FCRSO
 ) for more information about that.
 
-### Was the CFEclipse team involved with the development of ColdFusion
-Builder?
-Adobe has consulted Mark Drew during the development of ColdFusion Builder.
+### Was the CFEclipse team involved with the development of ColdFusionBuilder?
+Adobe has consulted Mark Drew during the early development of ColdFusion Builder.
 
 * * *
 
