@@ -141,8 +141,7 @@ In 1.3.5 this was turned on by default. It is easy to disable.
 Quick answer - you can't. Eclipse (and therefore CFEclipse) was designer
 around 'projects' and not around single file operations. Mark Drew has a good
 [blog entry explaining this
-behavior](http://www.markdrew.co.uk/blog/index.cfm/2007/1/26/Ask-Mark-Why-you-
-cant-edit-files-in-CFEclipse-from-straight-from-Windows-Explorer).
+behavior](http://www.markdrew.co.uk/blog/post.cfm/ask-mark-why-you-can-t-edit-files-in-cfeclipse-straight-from-windows-explorer).
 
 However, see the [[CFEclipseCall]] which helps to add this functionality.
 
