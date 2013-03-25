@@ -36,7 +36,7 @@ The next release should have better parsing and other kewlness
 * [[Troubleshooting]]
 
 ## Installation
-* [[Installing CFEclipse]] (includes [suggested plugins](Installing-CFEclipse-Extra-Plugins))
+* [[Installing CFEclipse]] (includes [Other-Useful-Plugins](Installing-CFEclipse-Extra-Plugins))
 * [[Command Line Switches]]
 * [[Performance Settings]]
 * [Setting up CFEclipseCall](wiki/CFEclipseCall) (double click access to cfm/cfc files)
