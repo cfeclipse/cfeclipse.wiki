@@ -10,9 +10,9 @@ server on your local network for easy sharing of Snippets.
 
 ## Public SnipEx Servers
 
-  * CFSnippets: [http://cfsnippets.org/](http://cfsnippets.org/) (registration req'd to upload) 
   * CFLib: [http://www.cflib.org/snipex/snipex.cfc](http://www.cflib.org/snipex/snipex.cfc)
-  * Todd Sharp's CFSnippets SnipEx Server: [http://www.cfsnippets.org/model/snippets/snipEx/snipEx.cfc](http://www.cfsnippets.org/model/snippets/snipEx/snipEx.cfc)
+  * <del>CFSnippets: cfsnippets.org</del> [offline,nsfw]
+
 
 ## Adding A New SnipEx Server In CFEclipse
 
@@ -41,4 +41,3 @@ Cache--and-CFLib-SnipEx-Update))
   2. Change to .metadata/.plugins/org.cfeclipse.cfml/snipex 
   3. Delete all XML files 
   4. Restart Eclipse 
-
