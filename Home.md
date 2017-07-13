@@ -5,7 +5,7 @@ The goal of the CFEclipse project is to create a plugin for the Eclipse platform
 As well as allowing developers to take advantage of the wealth of other Eclipse plugins, CFEclipse comes with a developer friendly price tag... It's FREE! CFEclipse is an open-source project solely supported by volunteers! 
 
 ## CFEclipse Info
-* Current Release: **CFEclipse 1.4.4**
+* Current Release: **CFEclipse 1.5.2**
 * Requirements:
     * Eclipse 3.5.x (Galileo) - CFEclipse >= 1.3.5
     * Eclipse 3.4.x (Ganymede) - CFEclipse <= 1.3.5
@@ -16,7 +16,7 @@ As well as allowing developers to take advantage of the wealth of other Eclipse 
 * See [[Installing CFEclipse]] for detailed installation instructions
 * See [[Known Issues]] for workarounds to the most common problems
 
-## Upcoming Release 1.4.5
+## Upcoming Release 1.5.3
 The next release should have better parsing and other kewlness
 * [[Release Cycle]]
 
