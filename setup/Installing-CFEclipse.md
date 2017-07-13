@@ -3,8 +3,6 @@
   1. Install Eclipse 
   2. Install CFEclipse 
 
-Also see the "Manual" and "Alternative" installation methods below.
-
 ## Installing Eclipse
 
 You must first have [Eclipse](https://www.eclipse.org/downloads/eclipse-packages/) installed.
