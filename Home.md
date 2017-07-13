@@ -8,10 +8,11 @@ As well as allowing developers to take advantage of the wealth of other Eclipse 
 * Current Release: **CFEclipse 1.5.2**
 * Requirements:
     * Eclipse 4.5.x (Mars) or higher
-** Java 1.7+
-* Update URL (Stable):  http://cfeclipse.org/update
-* Preview (Milestone) builds:  http://cfeclipse.org/update-preview
-* Development builds:  http://cfeclipse.org/update-dev
+    * Java 1.7+
+* Update Sites
+    * Stable:  http://cfeclipse.org/update
+    * Preview (Milestone) builds:  http://cfeclipse.org/update-preview
+    * Development builds:  http://cfeclipse.org/update-dev
 * See [[Installing CFEclipse]] for detailed installation instructions
 * See [[Known Issues]] for workarounds to the most common problems
 
