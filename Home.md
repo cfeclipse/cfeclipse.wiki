@@ -52,7 +52,6 @@ The next release should have better parsing and other kewlness
 * [List of editors that support CFML](wiki/cfml-editor-list)
 
 ## CFEclipse Developer Topics
-* [How to checkout CFEclipse source](wiki/checking-out-cfeclipse)
 * [How to build CFEclipse from source](wiki/building-cfeclipse)
 * [[Release Cycle]]
 * Build Errors? [How To View Error Logs](wiki/Viewing-Eclipse-Error-Logs)
