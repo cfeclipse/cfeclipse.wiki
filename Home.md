@@ -7,11 +7,10 @@ As well as allowing developers to take advantage of the wealth of other Eclipse 
 ## CFEclipse Info
 * Current Release: **CFEclipse 1.5.2**
 * Requirements:
-    * Eclipse 3.5.x (Galileo) - CFEclipse >= 1.3.5
-    * Eclipse 3.4.x (Ganymede) - CFEclipse <= 1.3.5
-** Java 1.5+
-* Update URL:  http://cfeclipse.org/update
-* Preview builds:  http://cfeclipse.org/update-preview
+    * Eclipse 4.5.x (Mars) or higher
+** Java 1.7+
+* Update URL (Stable):  http://cfeclipse.org/update
+* Preview (Milestone) builds:  http://cfeclipse.org/update-preview
 * Development builds:  http://cfeclipse.org/update-dev
 * See [[Installing CFEclipse]] for detailed installation instructions
 * See [[Known Issues]] for workarounds to the most common problems
