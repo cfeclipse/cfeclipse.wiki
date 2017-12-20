@@ -13,6 +13,19 @@ For basic needs, the "Eclipse IDE for JavaScript and Web Developers" install wil
 comparison chart](https://www.eclipse.org/downloads/compare.php?release=oxygen)
 for the choosing a different version of Eclipse.
 
+## Install MXUnit 
+
+_**As of November 2017 this additional step is required, owing to the MXUnit domain having expired - see [Issue 92](https://github.com/cfeclipse/cfeclipse/issues/92) for details**_
+
+  1. Select `Help` > `Install new software...` menu option. 
+  2. Type `http://cfeclipse.org/mxunit/update-dev` into the `Work with` box and press `Add...`. 
+  3. Type `MXUnit` into the `Name` field and press `OK`. 
+  4. Wait while Eclipse says `Pending` in the main part of the dialogue. 
+  5. Tick `MXUnit` and press `Next`. 
+  6. Press `Finish`
+  7. Wait while Eclipse downloads and installs MXUnit. You should see a progress indicator in the bottom of the window. 
+  8. After installing Eclipse will prompt you to restart Eclipse, which you should do. 
+
 ## Installing CFEclipse
 
 **Eclipse Update sites**
@@ -29,7 +42,7 @@ The easiest way to install CFEclipse is to use the built-in installation tool:
   2. Type `http://www.cfeclipse.org/update` into the `Work with` box and press `Add...`. 
   3. Type `CFEclipse` into the `Name` field and press `OK`. 
   4. Wait while Eclipse says `Pending` in the main part of the dialogue. 
-  5. Tick `CFEclipse (including CFUnit and Frameworks)` and press `Next`. 
+  5. Tick `CFEclipse (including CFUnit and Frameworks)`.  _**Ensure CFEclipse DocShare is NOT selected**_ __ and press `Next`. 
   6. Press `Finish`
-  7. Wait while Eclipse downloands and installs CFEclipse. You should see a progress indicator in the bottom of the window. 
+  7. Wait while Eclipse downloads and installs CFEclipse. You should see a progress indicator in the bottom of the window. 
   8. After installing Eclipse will prompt you to restart Eclipse, which you should do. 
