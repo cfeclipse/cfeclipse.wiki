@@ -29,7 +29,7 @@ The easiest way to install CFEclipse is to use the built-in installation tool:
   2. Type `http://www.cfeclipse.org/update` into the `Work with` box and press `Add...`. 
   3. Type `CFEclipse` into the `Name` field and press `OK`. 
   4. Wait while Eclipse says `Pending` in the main part of the dialogue. 
-  5. Tick `CFEclipse (including Frameworks)`.  _**Ensure CFEclipse DocShare is NOT selected**_ __ and press `Next`. 
+  5. Tick `CFEclipse (including Frameworks)`.  _You do not need to select Snippets - it will be installed automatically_ __ and press `Next`. 
   6. Press `Finish`
   7. Wait while Eclipse downloads and installs CFEclipse. You should see a progress indicator in the bottom of the window. 
   8. After installing Eclipse will prompt you to restart Eclipse, which you should do. 

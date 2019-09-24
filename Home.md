@@ -7,7 +7,7 @@ As well as allowing developers to take advantage of the wealth of other Eclipse 
 ## CFEclipse Info
 * Current Release: **CFEclipse 1.5.3**
 * Requirements:
-    * [Eclipse](https://www.eclipse.org/downloads/) 2019-09 or higher
+    * [Eclipse](https://www.eclipse.org/downloads/) 2019-06 or higher
     * Java 1.8+
 * Update Sites
     * Stable:  http://cfeclipse.org/update
