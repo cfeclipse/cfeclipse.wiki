@@ -5,20 +5,15 @@ The goal of the CFEclipse project is to create a plugin for the Eclipse platform
 As well as allowing developers to take advantage of the wealth of other Eclipse plugins, CFEclipse comes with a developer friendly price tag... It's FREE! CFEclipse is an open-source project solely supported by volunteers! 
 
 ## CFEclipse Info
-* Current Release: **CFEclipse 1.5.2**
+* Current Release: **CFEclipse 1.5.3**
 * Requirements:
-    * Eclipse 4.5.x (Mars) or higher
-    * Java 1.7+
+    * [Eclipse](https://www.eclipse.org/downloads/) 2019-09 or higher
+    * Java 1.8+
 * Update Sites
     * Stable:  http://cfeclipse.org/update
-    * Preview (Milestone) builds:  http://cfeclipse.org/update-preview
     * Development builds:  http://cfeclipse.org/update-dev
 * See [[Installing CFEclipse]] for detailed installation instructions
 * See [[Known Issues]] for workarounds to the most common problems
-
-## Upcoming Release 1.5.3
-The next release should have better parsing and other kewlness
-* [[Release Cycle]]
 
 ## The CFEclipse Project
 * [CFEclipse home page](http://cfeclipse.org)
@@ -26,9 +21,6 @@ The next release should have better parsing and other kewlness
 * [How To Report Bugs](Reporting-Bugs)
 * [How Can I Help With CFEclipse Development?](wiki/How-You-Can-Contribute-To-CFEclipse)
 * [CFEclipse Development Roadmap](wiki/roadmap)
-
-## CFEclipse News
-* [Templates in CFEclipse](http://blog.mxunit.org/2009/10/new-in-cfeclipse-templates.html)
 
 ## Support / Help
 * [Frequently Asked Questions](wiki/FAQ)

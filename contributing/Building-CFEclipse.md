@@ -8,7 +8,7 @@ Check out the CFEclipse source from git:
 
 ## Set up Eclipse for Plugin Development
 
-  * Download the "Eclipse for RCP and RAP Developers" package from https://www.eclipse.org/downloads/eclipse-packages/ Extract and run the executable, choosing a new workspace.
+  * Download the "Eclipse for RCP and RAP Developers" package from https://www.eclipse.org/downloads/packages/ Extract and run the executable, choosing a new workspace.
   * Add the CFLint update site: http://cfeclipse.org/cflint/update-dev, and install CFLint in Eclipse.
   * Select File -> Import -> Maven -> Existing Maven Projects.  Browse to the directory where you checked out the CFEclipse sources.  Select only the project "org.cfeclipse.cfml/pom.xml"
   * Press finish.
